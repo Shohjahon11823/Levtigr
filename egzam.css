@@ -1,0 +1,77 @@
+h2{
+    background-color: rgb(123, 169, 255);
+    color: rgb(44, 67, 110);
+    text-align: center;
+    border: 3px solid red;
+    border-radius: 15px;
+}
+b{
+    background-color: yellow;
+}
+em{
+    color: red;
+}
+h3{
+    color: green;
+}
+h3.som{
+    text-align: center;
+    background-color: yellow;
+}
+img{
+    width: 450px;
+    height: 250px;
+}
+div{
+    text-align: center;
+}
+div.som{
+    background-color: black;
+}
+p.som{
+    color: green;
+}
+input{
+    width: 1300px;
+    height: 25px;
+    border: 1px solid rgb(165, 165, 165);
+}
+input.som{
+    width: 10px;
+    height: 10px;
+}
+button{
+    width: 250px;
+    height: 30px;
+    background-color: cornflowerblue;
+    color: white;
+    font-size: 20px;
+}
+td.red{
+    background-color: red;
+    color: aliceblue;
+    text-align: center;
+    border: 1px solid rgb(161, 159, 159);
+}
+td.black{
+    background-color: black;
+    color: aliceblue;
+    text-align: center;
+    border: 1px solid rgb(161, 159, 159);
+}
+td.green{
+    color: aliceblue;
+    background-color: green;
+    text-align: center;
+    border: 1px solid rgb(161, 159, 159);
+}
+td.blue{
+    color: aliceblue;
+    background-color: blue;
+    text-align: center;
+    border: 1px solid rgb(161, 159, 159);
+}
+table{
+    width: 1100px;
+    border-collapse: collapse;
+}
